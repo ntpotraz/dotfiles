@@ -41,6 +41,15 @@ require("snacks").setup({
       git_diff = {
         focus = 'list',
       },
+      lsp_references = {
+        focus = 'list',
+      },
+      lsp_implementations = {
+        focus = 'list',
+      },
+      lsp_definitions = {
+        focus = 'list',
+      },
       explorer = {
         layout = {
           layout = {

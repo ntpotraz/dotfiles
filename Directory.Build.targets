@@ -1,0 +1,7 @@
+<Project>
+  <!-- Local-only: lets the .NET SDK (Roslyn/Zed) load projects that need Visual Studio's MSBuild. -->
+  <ItemGroup Condition="'$(MSBuildRuntimeType)' == 'Core'">
+    <COMReference Remove="@(COMReference)" />
+    <ProjectReference Remove="@(ProjectReference->WithMetadataValue('Extension', '.vcxproj'))" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,4 @@
+git:
+  diffRenderers:
+    - ColorArg: always
+      command: delta --{{colorScheme}} --paging=never --line-numbers

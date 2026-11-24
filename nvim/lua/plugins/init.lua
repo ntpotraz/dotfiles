@@ -25,11 +25,12 @@ vim.pack.add({
   gh('folke/lazydev.nvim'),
 
   -- UI
-  gh('folke/tokyonight.nvim'),
+  gh('ellisonleao/gruvbox.nvim'),
   gh('nvim-lualine/lualine.nvim'),
   gh('sphamba/smear-cursor.nvim'),
   gh('folke/noice.nvim'),
   gh('MunifTanjim/nui.nvim'),
+  gh('xiyaowong/transparent.nvim'),
 
   -- Picker & QoL utilities
   gh('folke/snacks.nvim'),

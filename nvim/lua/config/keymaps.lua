@@ -4,8 +4,8 @@
 
 local keymap = vim.keymap.set
 
-vim.g.mapleader = " "
-vim.g.maplocalleader = "\\"
+vim.g.mapleader = ' '
+vim.g.maplocalleader = '\\'
 
 -- General
 keymap('i', 'jk', '<ESC>', { noremap = true })
@@ -30,9 +30,9 @@ keymap('n', 'ss', '<CMD>split<CR>', { silent = true })
 keymap('n', 'sv', '<CMD>vs<CR>', { silent = true })
 
 -- System Copy/Paste
-keymap({'v', 'x'}, '<leader>y', '"+y"', { noremap = true, silent  = true })
-keymap('n', '<leader>yy', '"+yy"', { noremap = true, silent  = true })
-keymap({'n', 'v', 'x'}, '<leader>p', '"+p', { noremap = true, silent  = true })
+keymap({'v', 'x'}, '<leader>y', "'+y'", { noremap = true, silent  = true })
+keymap('n', '<leader>yy', "'+yy'", { noremap = true, silent  = true })
+keymap({'n', 'v', 'x'}, '<leader>p', "'+p", { noremap = true, silent  = true })
 keymap('n', '<leader>cp', function()
   local path = vim.fn.expand('%:p')
   vim.fn.setreg('+', path)
@@ -82,11 +82,11 @@ keymap( 'n', ']]', function() Snacks.words.jump() end, { desc = 'Jump to next in
 keymap( 'n', '[[', function() Snacks.words.jump(-1) end, { desc = 'Jump to previous instance of word' })
 
 -- Zen
-keymap( 'n', "<leader>z",  function() Snacks.zen() end, { desc = "Toggle Zen Mode" })
-keymap( 'n', "<leader>Z",  function() Snacks.zen.zoom() end, { desc = "Toggle Zoom" })
+keymap( 'n', '<leader>z',  function() Snacks.zen() end, { desc = 'Toggle Zen Mode' })
+keymap( 'n', '<leader>Z',  function() Snacks.zen.zoom() end, { desc = 'Toggle Zoom' })
 
 -- Terminal
-keymap( 'n', '<leader>tt', function() Snacks.terminal(nil, { win = {position = "float", border = true}}) end, { desc = 'Open [T]erminal' })
+keymap( 'n', '<leader>tt', function() Snacks.terminal(nil, { win = {position = 'float', border = true}}) end, { desc = 'Open [T]erminal' })
 
 -- Oil ---------------------------------------------------------------------------------------------
 keymap( 'n', '-', '<CMD>Oil --float<CR>', { noremap = true })
@@ -96,6 +96,15 @@ keymap('n', '<C-h>', '<CMD>NvimTmuxNavigateLeft<CR>', { noremap = true })
 keymap('n', '<C-j>', '<CMD>NvimTmuxNavigateDown<CR>', { noremap = true })
 keymap('n', '<C-k>', '<CMD>NvimTmuxNavigateUp<CR>', { noremap = true })
 keymap('n', '<C-l>', '<CMD>NvimTmuxNavigateRight<CR>', { noremap = true })
+
+-- These are hopefully temporary
+keymap('n', '<leader>h', '<CMD>NvimTmuxNavigateLeft<CR>', { noremap = true })
+keymap('n', '<leader>j', '<CMD>NvimTmuxNavigateDown<CR>', { noremap = true })
+keymap('n', '<leader>k', '<CMD>NvimTmuxNavigateUp<CR>', { noremap = true })
+keymap('n', '<leader>l', '<CMD>NvimTmuxNavigateRight<CR>', { noremap = true })
+
+-- Transparent -------------------------------------------------------------------------------------
+keymap('n', '<leader>tb', '<CMD>TransparentToggle<CR>', { noremap = true })
 
 -- Reference snippets for installed tools (uncomment or adapt as you like):
 --
