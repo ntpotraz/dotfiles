@@ -1,0 +1,114 @@
+{
+  // Theme & appearance (from Zed: Gruvbox Dark Hard / Gruvbox Light, VictorMono Nerd Font 15)
+  "workbench.colorTheme": "Gruvbox Dark Hard",
+  "workbench.preferredDarkColorTheme": "Gruvbox Dark Hard",
+  "workbench.preferredLightColorTheme": "Gruvbox Light Medium",
+  "editor.fontFamily": "'VictorMono Nerd Font', Consolas, 'Courier New', monospace",
+  "editor.fontSize": 15,
+  "editor.fontLigatures": true,
+
+  // Editor behavior (from Zed)
+  "editor.rulers": [100],
+  "editor.lineNumbers": "relative",
+  "editor.cursorSurroundingLines": 8,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.stickyScroll.enabled": true,
+  "editor.minimap.enabled": true,
+  "editor.parameterHints.enabled": true,
+  "editor.acceptSuggestionOnEnter": "off",
+  "editor.find.seedSearchStringFromSelection": "never",
+  "files.insertFinalNewline": false,
+  "files.trimTrailingWhitespace": false,
+
+  // Workbench, tabs & panels (from Zed)
+  "workbench.sideBar.location": "right",
+  "workbench.activityBar.compact": true,
+  "workbench.editor.showTabs": "multiple",
+  "workbench.editor.showIcons": false,
+  "workbench.editor.tabActionLocation": "right",
+  "workbench.editor.decorations.colors": true,
+  "workbench.navigationControl.enabled": true,
+  "scm.defaultViewMode": "tree",
+
+  // Diff editor (from Zed + existing VS Code preferences)
+  "diffEditor.renderSideBySide": true,
+  "diffEditor.ignoreTrimWhitespace": true,
+  "diffEditor.hideUnchangedRegions.enabled": true,
+
+  // Window & telemetry (from Zed)
+  "window.openFilesInNewWindow": "off",
+  "window.openFoldersInNewWindow": "off",
+  "telemetry.telemetryLevel": "off",
+
+  // Terminal: let pane/panel navigation keys pass through to VS Code (like Zed's Terminal context)
+  "terminal.integrated.commandsToSkipShell": [
+    "workbench.action.navigateLeft",
+    "workbench.action.navigateDown",
+    "workbench.action.navigateUp",
+    "workbench.action.navigateRight",
+    "workbench.view.explorer",
+    "workbench.view.scm",
+    "workbench.action.toggleSidebarVisibility",
+    "workbench.action.terminal.toggleTerminal"
+  ],
+
+  // Language-specific (from Zed: CSharp use_on_type_format: false)
+  "[csharp]": {
+    "editor.formatOnType": false
+  },
+
+  // Vim (from Zed vim_mode + keymap.json)
+  "vim.leader": "<space>",
+  "vim.smartRelativeLine": true,
+  "vim.handleKeys": {
+    "<C-h>": false,
+    "<C-j>": false,
+    "<C-k>": false,
+    "<C-l>": false,
+    "<C-g>": false,
+    "<C-n>": false,
+    "<C-t>": false
+  },
+
+  "vim.normalModeKeyBindingsNonRecursive": [
+    // Fuzzy finding
+    { "before": ["'", "f"], "commands": ["workbench.action.quickOpen"] },
+    { "before": ["'", "r"], "commands": ["workbench.action.findInFiles"] },
+    { "before": ["'", "e"], "commands": ["workbench.view.explorer"] },
+
+    // Window / split management (from Zed: s s / s v)
+    { "before": ["s", "s"], "commands": ["workbench.action.splitEditorDown"] },
+    { "before": ["s", "v"], "commands": ["workbench.action.splitEditorRight"] },
+
+    // Navigation
+    { "before": ["g", "r"], "commands": ["editor.action.goToReferences"] },
+    { "before": ["<space>", "t"], "commands": ["workbench.action.terminal.toggleTerminal"] },
+    { "before": ["<tab>"], "commands": ["workbench.action.nextEditor"] },
+    { "before": ["<S-tab>"], "commands": ["workbench.action.previousEditor"] },
+
+    // Centered scrolling and search
+    { "before": ["<C-d>"], "after": ["<C-d>", "z", "z"] },
+    { "before": ["<C-u>"], "after": ["<C-u>", "z", "z"] },
+    { "before": ["n"], "after": ["n", "z", "z"] },
+    { "before": ["N"], "after": ["N", "z", "z"] },
+
+    // Misc
+    { "before": ["<space>", "r", "n"], "commands": ["editor.action.rename"] },
+    { "before": ["<space>", "f"], "commands": ["editor.action.showHover"] },
+
+    // Neovim-style Y: yank to end of line
+    { "before": ["Y"], "after": ["y", "$"] }
+  ],
+
+  "vim.insertModeKeyBindings": [
+    { "before": ["j", "k"], "after": ["<Esc>"] }
+  ],
+
+  // Existing VS Code-specific settings
+  "claudeCode.preferredLocation": "panel",
+  "security.workspace.trust.untrustedFiles": "open",
+  "git.openRepositoryInParentFolders": "never",
+  "workbench.startupEditor": "none",
+  "extensions.ignoreRecommendations": true,
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+}

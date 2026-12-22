@@ -15,6 +15,7 @@ require('mason-tool-installer').setup ({
   ensure_installed = {
     'roslyn',
     'lua-language-server',
+    'basedpyright',
   }
 })
 

@@ -2,3 +2,8 @@ github-copilot/
 raycast/
 psmux/plugins/
 uv/
+vscode/*
+!vscode/settings.json
+!vscode/keybindings.json
+!vscode/snippets/
+

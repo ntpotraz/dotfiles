@@ -1,0 +1,57 @@
+// Place your key bindings in this file to override the defaults
+[
+  // Pane/panel navigation (Zed: ctrl-h/j/k/l)
+  { "key": "ctrl+h", "command": "workbench.action.navigateLeft",  "when": "!suggestWidgetVisible && !inQuickOpen" },
+  { "key": "ctrl+j", "command": "workbench.action.navigateDown",  "when": "!suggestWidgetVisible && !inQuickOpen" },
+  { "key": "ctrl+k", "command": "workbench.action.navigateUp",    "when": "!suggestWidgetVisible && !inQuickOpen" },
+  { "key": "ctrl+l", "command": "workbench.action.navigateRight", "when": "!suggestWidgetVisible && !inQuickOpen" },
+
+  // Toggle file tree: open + focus explorer, or close sidebar if explorer is already focused (Zed: project_panel::Toggle)
+  {
+    "key": "ctrl+n",
+    "command": "workbench.view.explorer",
+    "when": "!suggestWidgetVisible && !inQuickOpen"
+  },
+  {
+    "key": "ctrl+n",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "explorerViewletFocus"
+  },
+
+  // Toggle git panel: open + focus Source Control, or close sidebar if already focused (Zed: git_panel::Toggle)
+  {
+    "key": "ctrl+g",
+    "command": "workbench.view.scm",
+    "when": "!suggestWidgetVisible && !inQuickOpen"
+  },
+  {
+    "key": "ctrl+g",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "sideBarFocus && activeViewlet == 'workbench.view.scm'"
+  },
+
+  // Toggle terminal panel (Zed: terminal_panel::Toggle)
+  {
+    "key": "ctrl+t",
+    "command": "workbench.action.terminal.toggleTerminal",
+    "when": "!suggestWidgetVisible && !inQuickOpen"
+  },
+
+  // Confirm completion in insert mode (Zed: editor::ConfirmCompletion)
+  {
+    "key": "ctrl+y",
+    "command": "acceptSelectedSuggestion",
+    "when": "suggestWidgetVisible && textInputFocus"
+  },
+
+  // ' e while the file explorer is focused closes the sidebar (Zed: ProjectPanel && not_editing)
+  {
+    "key": "' e",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "explorerViewletFocus && !inputFocus"
+  },
+
+  // Zed's EmptyPane bindings (VSCodeVim isn't active with no editor open)
+  { "key": "' f", "command": "workbench.action.quickOpen",    "when": "!editorIsOpen && !inputFocus && !terminalFocus" },
+  { "key": "' r", "command": "workbench.action.findInFiles",  "when": "!editorIsOpen && !inputFocus && !terminalFocus" }
+]

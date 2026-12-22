@@ -7,6 +7,11 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "auto_indent_on_paste": false,
+  "git": {
+    "diff_base": "head"
+  },
+  "preferred_line_length": 100,
   "cli_default_open_behavior": "existing_window",
   "ensure_final_newline_on_save": false,
   "remove_trailing_whitespace_on_save": false,
@@ -29,6 +34,9 @@
     "model_parameters": []
   },
   "git_panel": {
+    "entry_primary_click_action": "file_diff",
+    "file_icons": false,
+    "tree_view": true,
     "dock": "right"
   },
   "minimap": {
@@ -46,7 +54,7 @@
     "show": true
   },
   "diff_view_style": "split",
-  "auto_signature_help": true,
+  "auto_signature_help": false,
   "vertical_scroll_margin": 8.0,
   "show_wrap_guides": true,
   "wrap_guides": [100],
@@ -81,6 +89,18 @@
   "languages": {
     "CSharp": {
       "use_on_type_format": false
+    }
+  },
+  "theme_overrides": {
+    "Gruvbox Dark Hard": {
+      "syntax": {
+        "constant.comment.todo": {
+          "color": "#2aafd4"
+        },
+        "string.comment.info": {
+          "color": "#FC14FF"
+        },
+      }
     }
   }
 }
